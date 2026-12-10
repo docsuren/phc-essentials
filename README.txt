@@ -1,4 +1,4 @@
-Public Health Calculator: The Essentials, website version 1.2
+Public Health Calculator: The Essentials, website version 1.3
 A WizeLabs initiative of WizeLabs Health.
 Created and compiled by Dr Surendran Venkataraman and Dr Angusubalakshmi Rajasivachalam. (c) 2026. All rights reserved.
 
